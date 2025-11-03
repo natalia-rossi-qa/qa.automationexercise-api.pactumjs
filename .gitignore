@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Test results
+mochawesome-report/
+test-results/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+build/
