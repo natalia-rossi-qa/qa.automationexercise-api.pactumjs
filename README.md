@@ -63,7 +63,7 @@ git --version
 
 1. **Clone o repositório:**
 ```bash
-git clone https://github.com/seu-usuario/qa.automationexercise-api.pactumjs.git
+git clone https://github.com/natalia-rossi-qa/qa.automationexercise-api.pactumjs.git
 cd qa.automationexercise-api.pactumjs
 ```
 
